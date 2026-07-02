@@ -11,7 +11,7 @@ const multiplyNumbers = (a, b) => a * b;
 console.log(multiplyNumbers(5, 10)); // This will log 50.
 
 const myObject2 = {
-    name = "Intern",
+    name : "Intern",
     showClassic: function() {
         console.log("Classic function: " + this.name); // This will log "Classic function: Intern" because classic functions have their own 'this' context.
     },
